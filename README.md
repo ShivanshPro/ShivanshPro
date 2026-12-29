@@ -14,6 +14,12 @@ My website: [ishivansh.com](https://ishivansh.com/)
 
 [Code](https://github.com/ShivanshPro/keep-awake-mac) | [Download](https://github.com/ShivanshPro/keep-awake-mac/releases/latest) | [More on my site](https://ishivansh.com/open-source/)
 
+<img src="https://raw.githubusercontent.com/ShivanshPro/malware-scanner/main/whm/static/icon.svg" alt="Malware Scanner icon" width="64">
+
+**[Malware Scanner](https://github.com/ShivanshPro/malware-scanner)** is a free plugin for WHM that watches the websites on a cPanel server for malware and scans the whole server once a day. It works with ClamAV and ImunifyAV, has a safe quarantine, and sends alerts by email and Telegram. Written in Python, MIT license.
+
+[Code](https://github.com/ShivanshPro/malware-scanner) | [Download](https://github.com/ShivanshPro/malware-scanner/releases/latest) | [More on my site](https://ishivansh.com/open-source/#malware-scanner)
+
 ## What I work with
 
 - **Servers and hosting:** Linux, cPanel, WHMCS. Server setup, site moves, billing automation and security.
